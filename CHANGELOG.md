@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-21
+
 ### Removed
 
 - **Breaking: removed `Mutare.Phoenix.Redirect` (`:redirect_status`)** from the package
@@ -19,6 +21,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
     reports it as ineffective, and `--strict-ignores` fails the run. Delete the comment,
     or use `# mutare:ignore[http_status]` on the `put_status/2` call that sets the
     redirect status.
+
+### Changed
+
+- Requires Mutare 0.6 (`{:mutare, "~> 0.6.0"}`) and `mutare_plug` 0.3 (`{:mutare_plug, "~> 0.3.0"}`).
 
 ### Fixed
 
@@ -103,7 +109,8 @@ families (`:plug_halt`, `:http_status`, `:plug_session`, `:resp_header`,
 - `Mutare.Phoenix.all/0` for splicing the Phoenix families into a `:mutators`
   list, composing with `Mutare.Plug.all/0`.
 
-[Unreleased]: https://github.com/foxbenjaminfox/mutare_phoenix/compare/v0.3.1...HEAD
+[Unreleased]: https://github.com/foxbenjaminfox/mutare_phoenix/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/foxbenjaminfox/mutare_phoenix/compare/v0.3.1...v0.4.0
 [0.3.1]: https://github.com/foxbenjaminfox/mutare_phoenix/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/foxbenjaminfox/mutare_phoenix/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/foxbenjaminfox/mutare_phoenix/compare/v0.1.0...v0.2.0
